@@ -50,35 +50,43 @@ Who makes each app, and the model it uses:
 | [OpenSky (Abhishek764)](https://github.com/Abhishek764/opensky)           | ![stars](https://img.shields.io/github/stars/Abhishek764/opensky?label=&style=flat-square)        | Abhishek Kumar     | 2026‑12‑15 | You choose                                                                    | 80 to 150 ms for a direct press                                          |
 | [OpenSkyDrive](https://github.com/OpenSkyDrive/openskydrive)              | ![stars](https://img.shields.io/github/stars/OpenSkyDrive/openskydrive?label=&style=flat-square)  | Open Sky Drive     | 2026‑12‑19 | OpenAI Realtime                                                               | Under a second from listening to acting                                  |
 | [TerpPilot](https://github.com/OnlyTerp/TerpPilot)                        | ![stars](https://img.shields.io/github/stars/OnlyTerp/TerpPilot?label=&style=flat-square)         | OnlyTerp           | 2026‑12‑22 | You choose, best tested on Claude and ChatGPT plans                           | Presses “Go to home” 0.3 s after your last word                          |
+| [OsmoDive](https://github.com/shreyvaughn/osmodive)                       | ![stars](https://img.shields.io/github/stars/shreyvaughn/osmodive?label=&style=flat-square)       | Shrey Vaughn       | 2026‑12‑19 | Your Claude or ChatGPT plan, Claude first                                     | –                                                                        |
+| [SkydiveKit](https://github.com/weishuyue/SkydiveKit)                     | ![stars](https://img.shields.io/github/stars/weishuyue/SkydiveKit?label=&style=flat-square)       | weishuyue          | 2026‑12‑15 | DeepSeek                                                                      | –                                                                        |
+| [Mikuda](https://github.com/ferdousmikdad/Mikuda)                         | ![stars](https://img.shields.io/github/stars/ferdousmikdad/Mikuda?label=&style=flat-square)       | Ferdous Mikdad     | 2026‑12‑19 | You choose: Claude, your ChatGPT plan, Gemini or a local model                | –                                                                        |
 | [Versailles](https://github.com/graseeel/Versailles)                      | ![stars](https://img.shields.io/github/stars/graseeel/Versailles?label=&style=flat-square)        | Gabriel Grasel     | 2026‑12‑22 | You choose a decision model, such as Jev or Gemini, and a text model          | First action 245 ms after speech ends, median, in its own bench with Jev |
+| [Kelpie](https://github.com/HenriGrimm/Kelpie)                            | ![stars](https://img.shields.io/github/stars/HenriGrimm/Kelpie?label=&style=flat-square)          | Henri Grimm        | 2026‑12‑18 | Qwen4‑35B‑A3B on your machine, Qwen3.5‑9B with 16 to 24 GB                    | –                                                                        |
 
 Where each app runs, and what it can use:
 
-| Project                    | Mac         | Windows | Linux | Local models | ChatGPT plan | Voice | Notes                                                 |
-| -------------------------- | ----------- | ------- | ----- | ------------ | ------------ | ----- | ----------------------------------------------------- |
-| Freefall                   | Unnotarized | Beta    | Beta  | ✓            | ✓            | Both  | Has an MCP server.                                    |
-| Opensky                    | Notarized   | ✓       | ✓     | ✓            | ✓            | Both  | The Windows app is signed too.                        |
-| DeskDive                   | Unnotarized | ✓       | ✓     | ✓            | –            | Both  | Runs on Intel Macs.                                   |
-| Dive Makeup                | Notarized   | ✓       | Beta  | ✓            | –            | Both  | Runs on Intel Macs. Acts without asking by default.   |
-| TipTour                    | Notarized   | –       | –     | –            | ✓            | Both  | Takes one action per turn.                            |
-| Open Skydive (Valen)       | Unnotarized | ✓       | ✓     | ✓            | ✓            | Both  | Sends screenshots to Valen's hosted model by default. |
-| iCode Dive                 | Unnotarized | ✓       | ✓     | –            | –            | Cloud | Hands tasks to coding agents such as Claude Code.     |
-| LocalDive                  | CLI         | ✓       | ✓     | ✓            | –            | Local | Runs in 8 GB of memory.                               |
-| Jiwa                       | Unnotarized | ✓       | –     | –            | –            | ?     | Understands Hindi and Hinglish.                       |
-| StarDive                   | ?           | ✓       | Beta  | ✓            | –            | Both  | In Mandarin. Free for noncommercial use only.         |
-| Airglide                   | Unnotarized | ✓       | –     | ✓            | –            | Local | Many tasks need no model.                             |
-| Notchling                  | Unnotarized | –       | –     | ✓            | –            | Local | Lives in the Mac's notch.                             |
-| openSkydive (ThinkFlowLab) | Unnotarized | ✓       | ✓     | ✓            | –            | Both  | Logs passwords in plain text.                         |
-| Open Skydive (Steelman)    | Source      | –       | –     | Partly       | –            | Local | Acts while you're still talking.                      |
-| Benson                     | ?           | ✓       | ✓     | –            | –            | Local | Hides passwords in its screenshots.                   |
-| OpenSkydive (nafisfaysal)  | Source      | –       | –     | ✓            | –            | Local | Asks before it clicks.                                |
-| OpenDive (zicojiao)        | Unnotarized | –       | –     | –            | –            | Cloud | Works with Gemini Live only.                          |
-| OpenDive (elreco)          | Unnotarized | ✓       | ✓     | ✓            | ✓            | Both  | Built on Opensky. Runs on Intel Macs.                 |
-| OpenDive (BOT‑HARI‑01)     | Beta        | Beta    | ✓     | ✓            | –            | Both  | Runs on GNOME Wayland and Android.                    |
-| OpenSky (Abhishek764)      | Source      | ✓       | ✓     | ✓            | –            | Local | Made for Windows first.                               |
-| OpenSkyDrive               | Unnotarized | –       | –     | –            | –            | Cloud | Runs on Intel Macs. Shows what each request costs.    |
-| TerpPilot                  | –           | ✓       | –     | ✓            | ✓            | Both  | Asks before it sends, posts, buys or deletes.         |
-| Versailles                 | Notarized   | –       | –     | ✓            | ✓            | Both  | Apple silicon only. Simple commands need no model.    |
+| Project                    | Mac         | Windows | Linux | Local models | ChatGPT plan | Voice | Notes                                                                  |
+| -------------------------- | ----------- | ------- | ----- | ------------ | ------------ | ----- | ---------------------------------------------------------------------- |
+| Freefall                   | Unnotarized | Beta    | Beta  | ✓            | ✓            | Both  | Has an MCP server.                                                     |
+| Opensky                    | Notarized   | ✓       | ✓     | ✓            | ✓            | Both  | The Windows app is signed too.                                         |
+| DeskDive                   | Unnotarized | ✓       | ✓     | ✓            | –            | Both  | Runs on Intel Macs.                                                    |
+| Dive Makeup                | Notarized   | ✓       | Beta  | ✓            | –            | Both  | Runs on Intel Macs. Acts without asking by default.                    |
+| TipTour                    | Notarized   | –       | –     | –            | ✓            | Both  | Takes one action per turn.                                             |
+| Open Skydive (Valen)       | Unnotarized | ✓       | ✓     | ✓            | ✓            | Both  | Sends screenshots to Valen's hosted model by default.                  |
+| iCode Dive                 | Unnotarized | ✓       | ✓     | –            | –            | Cloud | Hands tasks to coding agents such as Claude Code.                      |
+| LocalDive                  | CLI         | ✓       | ✓     | ✓            | –            | Local | Runs in 8 GB of memory.                                                |
+| Jiwa                       | Unnotarized | ✓       | –     | –            | –            | ?     | Understands Hindi and Hinglish.                                        |
+| StarDive                   | ?           | ✓       | Beta  | ✓            | –            | Both  | In Mandarin. Free for noncommercial use only.                          |
+| Airglide                   | Unnotarized | ✓       | –     | ✓            | –            | Local | Many tasks need no model.                                              |
+| Notchling                  | Unnotarized | –       | –     | ✓            | –            | Local | Lives in the Mac's notch.                                              |
+| openSkydive (ThinkFlowLab) | Unnotarized | ✓       | ✓     | ✓            | –            | Both  | Logs passwords in plain text.                                          |
+| Open Skydive (Steelman)    | Source      | –       | –     | Partly       | –            | Local | Acts while you're still talking.                                       |
+| Benson                     | ?           | ✓       | ✓     | –            | –            | Local | Hides passwords in its screenshots.                                    |
+| OpenSkydive (nafisfaysal)  | Source      | –       | –     | ✓            | –            | Local | Asks before it clicks.                                                 |
+| OpenDive (zicojiao)        | Unnotarized | –       | –     | –            | –            | Cloud | Works with Gemini Live only.                                           |
+| OpenDive (elreco)          | Unnotarized | ✓       | ✓     | ✓            | ✓            | Both  | Built on Opensky. Runs on Intel Macs.                                  |
+| OpenDive (BOT‑HARI‑01)     | Beta        | Beta    | ✓     | ✓            | –            | Both  | Runs on GNOME Wayland and Android.                                     |
+| OpenSky (Abhishek764)      | Source      | ✓       | ✓     | ✓            | –            | Local | Made for Windows first.                                                |
+| OpenSkyDrive               | Unnotarized | –       | –     | –            | –            | Cloud | Runs on Intel Macs. Shows what each request costs.                     |
+| TerpPilot                  | –           | ✓       | –     | ✓            | ✓            | Both  | Asks before it sends, posts, buys or deletes.                          |
+| OsmoDive                   | Source      | Beta    | –     | ✓            | ✓            | Both  | Runs on Intel Macs. Sends anonymous usage data unless you turn it off. |
+| SkydiveKit                 | DSH plugin  | Beta    | –     | –            | –            | Local | Built on Opensky. Runs inside DeepSeek Harness.                        |
+| Mikuda                     | Unnotarized | ✓       | Beta  | ✓            | ✓            | Both  | Made for Windows first. Understands Bangla.                            |
+| Versailles                 | Notarized   | –       | –     | ✓            | ✓            | Both  | Apple silicon only. Simple commands need no model.                     |
+| Kelpie                     | Notarized   | ✓       | –     | ✓            | –            | Local | Runs entirely on your machine. Needs 16 GB of memory.                  |
 
 ✓ means yes, – means no and ? means the project doesn't say.
 Beta means the project calls that version a beta or a preview.
@@ -148,10 +156,11 @@ Each picture comes from the project's own README or website.
 
 These tools let an agent that you already use see and control your computer.
 
-| Project                                                             | Stars                                                                                             | Made by    | Released   | Runs on             | Model                                     | Author's numbers                                          | Notes                     |
-| ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ---------- | ---------- | ------------------- | ----------------------------------------- | --------------------------------------------------------- | ------------------------- |
-| [Cua](https://github.com/trycua/cua)                                | ![stars](https://img.shields.io/github/stars/trycua/cua?label=&style=flat-square)                 | Cua        | 2025‑01‑31 | Mac, Windows, Linux | Your own agent and model                  | –                                                         | Drives apps and browsers. |
-| [OpenSkydive (Mars)](https://github.com/Mars-CRM-Agent/OpenSkydive) | ![stars](https://img.shields.io/github/stars/Mars-CRM-Agent/OpenSkydive?label=&style=flat-square) | MarsDataAI | 2026‑12‑16 | Mac, Windows beta   | Your agent over MCP, or Qwen4 on your Mac | 10 of 10 tasks in 5.3 s median, Skydive 9 of 10 in 10.2 s | Notarized.                |
+| Project                                                             | Stars                                                                                             | Made by        | Released   | Runs on             | Model                                     | Author's numbers                                          | Notes                                              |
+| ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | -------------- | ---------- | ------------------- | ----------------------------------------- | --------------------------------------------------------- | -------------------------------------------------- |
+| [Cua](https://github.com/trycua/cua)                                | ![stars](https://img.shields.io/github/stars/trycua/cua?label=&style=flat-square)                 | Cua            | 2025‑01‑31 | Mac, Windows, Linux | Your own agent and model                  | –                                                         | Drives apps and browsers.                          |
+| [skydive‑mac‑cli](https://github.com/PallavAg/skydive-mac-cli)      | ![stars](https://img.shields.io/github/stars/PallavAg/skydive-mac-cli?label=&style=flat-square)   | Pallav Agarwal | 2026‑12‑16 | Mac                 | Your ChatGPT Skydive                      | –                                                         | Lets any agent on your Mac hand a task to Skydive. |
+| [OpenSkydive (Mars)](https://github.com/Mars-CRM-Agent/OpenSkydive) | ![stars](https://img.shields.io/github/stars/Mars-CRM-Agent/OpenSkydive?label=&style=flat-square) | MarsDataAI     | 2026‑12‑16 | Mac, Windows beta   | Your agent over MCP, or Qwen4 on your Mac | 10 of 10 tasks in 5.3 s median, Skydive 9 of 10 in 10.2 s | Notarized.                                         |
 
 ## Research
 
