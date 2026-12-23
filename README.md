@@ -50,6 +50,7 @@ Who makes each app, and the model it uses:
 | [OpenSky (Abhishek764)](https://github.com/Abhishek764/opensky)           | ![stars](https://img.shields.io/github/stars/Abhishek764/opensky?label=&style=flat-square)        | Abhishek Kumar     | 2026‑12‑15 | You choose                                                                    | 80 to 150 ms for a direct press                            |
 | [OpenSkyDrive](https://github.com/OpenSkyDrive/openskydrive)              | ![stars](https://img.shields.io/github/stars/OpenSkyDrive/openskydrive?label=&style=flat-square)  | Open Sky Drive     | 2026‑12‑19 | OpenAI Realtime                                                               | Under a second from listening to acting                    |
 | [TerpPilot](https://github.com/OnlyTerp/TerpPilot)                        | ![stars](https://img.shields.io/github/stars/OnlyTerp/TerpPilot?label=&style=flat-square)         | OnlyTerp           | 2026‑12‑22 | You choose, best tested on Claude and ChatGPT plans                           | Presses “Go to home” 0.3 s after your last word            |
+| [Oxidive](https://github.com/nhtera/oxidive)                              | ![stars](https://img.shields.io/github/stars/nhtera/oxidive?label=&style=flat-square)             | nhtera             | 2026‑12‑16 | Gemini Live                                                                   | First action usually starts within a second                |
 
 Where each app runs, and what it can use:
 
@@ -77,6 +78,7 @@ Where each app runs, and what it can use:
 | OpenSky (Abhishek764)      | Source      | ✓       | ✓     | ✓            | –            | Local | Made for Windows first.                               |
 | OpenSkyDrive               | Unnotarized | –       | –     | –            | –            | Cloud | Runs on Intel Macs. Shows what each request costs.    |
 | TerpPilot                  | –           | ✓       | –     | ✓            | ✓            | Both  | Asks before it sends, posts, buys or deletes.         |
+| Oxidive                    | Notarized   | –       | –     | ✓            | ✓            | Both  | Has Undo. Acts without asking by default.             |
 
 ✓ means yes, – means no and ? means the project doesn't say.
 Beta means the project calls that version a beta or a preview.
