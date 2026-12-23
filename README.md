@@ -198,6 +198,7 @@ Released is the date that the model's Hugging Face page was created.
 | [Gemini](https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/) | Google     | 2026‑11‑19 | –             | Mac          | AI Plus, Pro, Ultra   | –                                                         | In U.S. English for now.                         |
 | [Manus Studio](https://manus.im/docs/features/desktop)                                | Manus      | 2026‑09‑28 | –             | Mac, Windows | Manus account         | –                                                         | Takes voice from your phone.                     |
 | [Comet](https://www.perplexity.ai/comet)                                              | Perplexity | 2025‑07‑09 | –             | Browser      | Free                  | –                                                         | Works in the browser only.                       |
+| [Raystep](https://raystep.ai/)                                                        | Raystep    | 2026‑12‑21 | GPT‑6.2 Sol   | Mac          | From $9/month         | 75 of 80 commands finished cleanly with synthetic speech  | Gemini Live for voice. Intel support in preview. |
 
 ## Contributing
 
