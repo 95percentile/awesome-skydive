@@ -55,6 +55,7 @@ Who makes each app, and the model it uses:
 | [Mikuda](https://github.com/ferdousmikdad/Mikuda)                         | ![stars](https://img.shields.io/github/stars/ferdousmikdad/Mikuda?label=&style=flat-square)       | Ferdous Mikdad     | 2026‑12‑19 | You choose: Claude, your ChatGPT plan, Gemini or a local model                | –                                                                        |
 | [Versailles](https://github.com/graseeel/Versailles)                      | ![stars](https://img.shields.io/github/stars/graseeel/Versailles?label=&style=flat-square)        | Gabriel Grasel     | 2026‑12‑22 | You choose a decision model, such as Jev or Gemini, and a text model          | First action 245 ms after speech ends, median, in its own bench with Jev |
 | [Kelpie](https://github.com/HenriGrimm/Kelpie)                            | ![stars](https://img.shields.io/github/stars/HenriGrimm/Kelpie?label=&style=flat-square)          | Henri Grimm        | 2026‑12‑18 | Qwen4‑35B‑A3B on your machine, Qwen3.5‑9B with 16 to 24 GB                    | –                                                                        |
+| [Oxidive](https://github.com/nhtera/oxidive)                              | ![stars](https://img.shields.io/github/stars/nhtera/oxidive?label=&style=flat-square)             | nhtera             | 2026‑12‑16 | Gemini Live                                                                   | First action usually starts within a second                              |
 
 Where each app runs, and what it can use:
 
@@ -87,6 +88,7 @@ Where each app runs, and what it can use:
 | Mikuda                     | Unnotarized | ✓       | Beta  | ✓            | ✓            | Both  | Made for Windows first. Understands Bangla.                            |
 | Versailles                 | Notarized   | –       | –     | ✓            | ✓            | Both  | Apple silicon only. Simple commands need no model.                     |
 | Kelpie                     | Notarized   | ✓       | –     | ✓            | –            | Local | Runs entirely on your machine. Needs 16 GB of memory.                  |
+| Oxidive                    | Notarized   | –       | –     | ✓            | ✓            | Both  | Has Undo. Acts without asking by default.                              |
 
 ✓ means yes, – means no and ? means the project doesn't say.
 Beta means the project calls that version a beta or a preview.
