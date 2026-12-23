@@ -152,6 +152,7 @@ These tools let an agent that you already use see and control your computer.
 | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ---------- | ---------- | ------------------- | ----------------------------------------- | --------------------------------------------------------- | ------------------------- |
 | [Cua](https://github.com/trycua/cua)                                | ![stars](https://img.shields.io/github/stars/trycua/cua?label=&style=flat-square)                 | Cua        | 2025‑01‑31 | Mac, Windows, Linux | Your own agent and model                  | –                                                         | Drives apps and browsers. |
 | [OpenSkydive (Mars)](https://github.com/Mars-CRM-Agent/OpenSkydive) | ![stars](https://img.shields.io/github/stars/Mars-CRM-Agent/OpenSkydive?label=&style=flat-square) | MarsDataAI | 2026‑12‑16 | Mac, Windows beta   | Your agent over MCP, or Qwen4 on your Mac | 10 of 10 tasks in 5.3 s median, Skydive 9 of 10 in 10.2 s | Notarized.                |
+| [Raystep Driver](https://github.com/raystepai/raystep-driver)       | ![stars](https://img.shields.io/github/stars/raystepai/raystep-driver?label=&style=flat-square)   | Raystep    | 2026‑12‑21 | Mac (Apple silicon) | Your own agent and model                  | 31/32 foreground, 18/24 background in Chrome (v0.1.0)     | Swift, CLI and MCP.       |
 
 ## Research
 
