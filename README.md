@@ -55,6 +55,7 @@ Who makes each app, and the model it uses:
 | [Mikuda](https://github.com/ferdousmikdad/Mikuda)                         | ![stars](https://img.shields.io/github/stars/ferdousmikdad/Mikuda?label=&style=flat-square)       | Ferdous Mikdad     | 2026‑12‑19 | You choose: Claude, your ChatGPT plan, Gemini or a local model                | –                                                                        |
 | [Versailles](https://github.com/graseeel/Versailles)                      | ![stars](https://img.shields.io/github/stars/graseeel/Versailles?label=&style=flat-square)        | Gabriel Grasel     | 2026‑12‑22 | You choose a decision model, such as Jev or Gemini, and a text model          | First action 245 ms after speech ends, median, in its own bench with Jev |
 | [Kelpie](https://github.com/HenriGrimm/Kelpie)                            | ![stars](https://img.shields.io/github/stars/HenriGrimm/Kelpie?label=&style=flat-square)          | Henri Grimm        | 2026‑12‑18 | Qwen4‑35B‑A3B on your machine, Qwen3.5‑9B with 16 to 24 GB                    | –                                                                        |
+| [Omarchy Dive](https://github.com/rh0kzy/omarchy-dive)                    | ![stars](https://img.shields.io/github/stars/rh0kzy/omarchy-dive?label=&style=flat-square)        | Aymen Belkadi      | 2026‑12‑22 | DeepSeek V4.1 Flash via OpenCode Go; local Ollama or OpenAI-compatible        | JPEG capture 55.2 ms median; provider 1.2–2.7 s per request              |
 
 Where each app runs, and what it can use:
 
@@ -87,6 +88,7 @@ Where each app runs, and what it can use:
 | Mikuda                     | Unnotarized | ✓       | Beta  | ✓            | ✓            | Both  | Made for Windows first. Understands Bangla.                            |
 | Versailles                 | Notarized   | –       | –     | ✓            | ✓            | Both  | Apple silicon only. Simple commands need no model.                     |
 | Kelpie                     | Notarized   | ✓       | –     | ✓            | –            | Local | Runs entirely on your machine. Needs 16 GB of memory.                  |
+| Omarchy Dive               | –           | –       | ✓     | ✓            | –            | Both  | Omarchy 4.6+ only. Enforced approval gate; MCP; native tools.          |
 
 ✓ means yes, – means no and ? means the project doesn't say.
 Beta means the project calls that version a beta or a preview.
