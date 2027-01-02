@@ -171,6 +171,7 @@ These tools let an agent that you already use see and control your computer.
 | [Cua](https://github.com/trycua/cua)                                | ![stars](https://img.shields.io/github/stars/trycua/cua?label=&style=flat-square)                 | Cua            | 2025‑01‑31 | Mac, Windows, Linux | Your own agent and model                  | –                                                         | Drives apps and browsers.                          |
 | [skydive‑mac‑cli](https://github.com/PallavAg/skydive-mac-cli)      | ![stars](https://img.shields.io/github/stars/PallavAg/skydive-mac-cli?label=&style=flat-square)   | Pallav Agarwal | 2026‑12‑16 | Mac                 | Your ChatGPT Skydive                      | –                                                         | Lets any agent on your Mac hand a task to Skydive. |
 | [OpenSkydive (Mars)](https://github.com/Mars-CRM-Agent/OpenSkydive) | ![stars](https://img.shields.io/github/stars/Mars-CRM-Agent/OpenSkydive?label=&style=flat-square) | MarsDataAI     | 2026‑12‑16 | Mac, Windows beta   | Your agent over MCP, or Qwen4 on your Mac | 10 of 10 tasks in 5.3 s median, Skydive 9 of 10 in 10.2 s | Notarized.                                         |
+| [Focus Trail for SkyDive](https://github.com/yozeg/skydive-focus-trail) | ![stars](https://img.shields.io/github/stars/yozeg/skydive-focus-trail?label=&style=flat-square) | yozeg | 2026‑12‑22 | Mac | Your ChatGPT Skydive, Codex, or any MCP client | – | Notarized macOS focus tracker with PostgreSQL 16, 20 MCP tools and 6 resources. |
 
 ## Research
 
