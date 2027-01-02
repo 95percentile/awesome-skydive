@@ -129,6 +129,7 @@ These apps let you talk from your phone to the agent on your Mac.
 | --------------------------------------------------- | ------------- | ---------- | ------------ | ------------------ | ------------- | ----------------------------------------------------------------------------------- | ---------------------- |
 | [Pocketdive](https://github.com/Samraaj/Pocketdive) | Samraaj Bath  | 2026‑12‑15 | Browser      | ✓                  | –             | Free                                                                                | GPL‑3.0. You build it. |
 | [Skywire](https://skywireremote.com)                | 95 Percentile | 2026‑12‑16 | iPhone app   | ✓                  | ✓             | Free to try. $29 once for all your Macs for the first 500 buyers, then $79 per Mac. | Made by us.            |
+| [Alook](https://alook.ai)                           | Memodb / Alook | 2026‑08    | Browser & Mobile | –                  | ✓             | Free tier + Apache-2.0 open source                                                  | Steer local Claude Code, Codex, OpenCode & Cursor agents on your Mac from web/mobile in shared team channels. |
 
 ## Screenshots
 
