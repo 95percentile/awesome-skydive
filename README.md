@@ -60,6 +60,7 @@ Who makes each app, and the model it uses:
 | [OpenSkyDrive](https://github.com/OpenSkyDrive/openskydrive)              | ![stars](https://img.shields.io/github/stars/OpenSkyDrive/openskydrive?label=&style=flat-square)  | Open Sky Drive     | 2026‑12‑19 | OpenAI Realtime                                                               | Under a second from listening to acting                                  |
 | [Mikuda](https://github.com/ferdousmikdad/Mikuda)                         | ![stars](https://img.shields.io/github/stars/ferdousmikdad/Mikuda?label=&style=flat-square)       | Ferdous Mikdad     | 2026‑12‑19 | You choose: Claude, your ChatGPT plan, Gemini or a local model                | –                                                                        |
 | [Kelpie](https://github.com/HenriGrimm/Kelpie)                            | ![stars](https://img.shields.io/github/stars/HenriGrimm/Kelpie?label=&style=flat-square)          | Henri Grimm        | 2026‑12‑18 | Qwen4‑35B‑A3B on your machine, Qwen3.5‑9B with 16 to 24 GB                    | –                                                                        |
+| [UltraDive](https://github.com/ReallyFloppyPenguin/UltraDive)             | ![stars](https://img.shields.io/github/stars/ReallyFloppyPenguin/UltraDive?label=&style=flat-square) | ReallyFloppyPenguin | 2026‑12‑18 | You choose: your Claude plan, OpenRouter, Ollama or others                    | 8 of 8 desktop and browser tasks, 7.1 s on average                       |
 
 Where each app runs, and what it can use:
 
@@ -97,6 +98,7 @@ Where each app runs, and what it can use:
 | OpenSkyDrive               | Unnotarized | –       | –     | –            | –            | Cloud | Runs on Intel Macs. Shows what each request costs.                               |
 | Mikuda                     | Unnotarized | ✓       | Beta  | ✓            | ✓            | Both  | Made for Windows first. Understands Bangla.                                      |
 | Kelpie                     | Notarized   | ✓       | –     | ✓            | –            | Local | Runs entirely on your machine. Needs 16 GB of memory.                            |
+| UltraDive                  | Unnotarized | ✓       | ✓     | ✓            | –            | Both  | Apple silicon only on Mac. Has an MCP server. Waits before it sends or buys.     |
 
 ✓ means yes, – means no and ? means the project doesn't say.
 Beta means the project calls that version a beta or a preview.
